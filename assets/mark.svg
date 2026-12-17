@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="#203f63">
+  <g id="petal">
+    <path fill-rule="evenodd" d="M24 0 34 10 24 20 14 10Zm0 5-5 5 5 5 5-5Z"/>
+    <path d="m24 7 3 3-3 3-3-3zM5 5l7 1 1 7-7-1zM14 14l6 2 2 6-6-2z"/>
+  </g>
+  <use href="#petal" transform="rotate(90 24 24)"/><use href="#petal" transform="rotate(180 24 24)"/><use href="#petal" transform="rotate(270 24 24)"/>
+  <path fill="#b36935" d="m24 20 4 4-4 4-4-4z"/>
+</svg>

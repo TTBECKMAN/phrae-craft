@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 78 22" fill="#a76535">
+  <path id="small" d="m0 11 2.5-2.5L5 11l-2.5 2.5zm6 0 7-7 7 7-7 7zm3.5 0 3.5 3.5 3.5-3.5L13 7.5zM21 11l3.5-3.5L28 11l-3.5 3.5z" fill-rule="evenodd"/>
+  <use href="#small" transform="translate(78 0) scale(-1 1)"/>
+  <path fill-rule="evenodd" d="m39 0 11 11-11 11-11-11zm0 4-7 7 7 7 7-7zm0 3 4 4-4 4-4-4z"/>
+</svg>
